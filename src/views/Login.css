@@ -1,0 +1,82 @@
+.login-body {
+    height: 100vh;
+    width: 100%;
+    background-color: #eaf1fe;
+    display: flex;
+    overflow: hidden;
+}
+
+
+/* 左侧背景图区域 */
+.bg {
+    flex: 1;
+    /* background-image: url('../../assets/login_img_02.jpg'); */
+    background-size: cover;
+    /* 让图片铺满且不变形 */
+    background-position: center;
+    /* 居中显示 */
+    background-repeat: no-repeat;
+    /* 不重复 */
+}
+
+.login-panel {
+    width: 400px;
+    margin-right: 10%;
+    margin-top: calc((100vh - 500px) / 2);
+    height: min-content;
+}
+
+.login-register {
+    padding: 25px;
+    background: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.login-title {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.check-code-panel {
+    display: flex;
+    align-items: center;
+}
+
+.check-code {
+    margin-left: 10px;
+    cursor: pointer;
+    height: 32px;
+    border: 1px solid #d9d9d9;
+}
+
+.send-email-panel {
+    display: flex;
+    width: 100%;
+}
+
+.no-account {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.login-btn-qq {
+    margin-top: 20px;
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    color: gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-btn-qq img {
+    height: 24px;
+    margin-left: 10px;
+    cursor: pointer;
+}
